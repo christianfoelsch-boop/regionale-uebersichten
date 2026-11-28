@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:08:06+00:00",
+  "updated": "2026-11-28T22:07:29+00:00",
   "status": "Live-Abgleich erfolgreich: 95 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
@@ -1518,8 +1518,8 @@
       "competition": "Landesklasse West Brandenburg, 13. Spieltag",
       "home": "FSV Veritas Wittenberge/Breese",
       "away": "TSV Wustrau",
-      "home_score": 1,
-      "away_score": 0,
+      "home_score": 3,
+      "away_score": 5,
       "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
@@ -1556,8 +1556,8 @@
       "competition": "Landesklasse West Brandenburg, 13. Spieltag",
       "home": "SV Babelsberg 03 II",
       "away": "SSV Einheit Perleberg",
-      "home_score": 1,
-      "away_score": 2,
+      "home_score": 0,
+      "away_score": 6,
       "status": "finished",
       "tracked_clubs": [
         "SSV Einheit Perleberg"
@@ -1596,8 +1596,8 @@
       "competition": "Landesklasse West Brandenburg, 13. Spieltag",
       "home": "SG Michendorf",
       "away": "Pritzwalker FHV 03",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "status": "finished",
       "tracked_clubs": [
         "Pritzwalker FHV 03"
