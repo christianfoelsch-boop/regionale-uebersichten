@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:10:53+00:00",
+  "updated": "2026-11-29T22:08:24+00:00",
   "status": "Live-Abgleich erfolgreich: 87 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
@@ -1494,9 +1494,9 @@
       "competition": "Kreisoberliga Prignitz/Ruppin, 12. Spieltag",
       "home": "FSV Veritas Wittenberge/Breese II",
       "away": "SV Eintracht Alt Ruppin",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -1513,9 +1513,9 @@
       "competition": "Kreisoberliga Prignitz/Ruppin, 12. Spieltag",
       "home": "Putlitzer SV 1921",
       "away": "Zernitzer SV 1951",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "Putlitzer SV 1921"
       ],
@@ -1570,9 +1570,9 @@
       "competition": "Kreisoberliga Prignitz/Ruppin, 12. Spieltag",
       "home": "SV Blumenthal-Grabow",
       "away": "SV Union Neuruppin 1990",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "SV Blumenthal-Grabow"
       ],
@@ -1589,9 +1589,9 @@
       "competition": "Kreisoberliga Prignitz/Ruppin, 12. Spieltag",
       "home": "SV Eiche 05 Weisen",
       "away": "Meyenburger SV Wacker 1922",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "finished",
       "tracked_clubs": [
         "Meyenburger SV Wacker 1922"
       ],
@@ -1627,9 +1627,9 @@
       "competition": "Kreisliga West Prignitz/Ruppin, 11. Spieltag",
       "home": "SV Groß Buchholz 85",
       "away": "SC Hertha Karstädt 1923",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 6,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "SC Hertha Karstädt 1923"
       ],
