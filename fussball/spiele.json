@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:01:30+00:00",
+  "updated": "2026-11-29T14:10:53+00:00",
   "status": "Live-Abgleich erfolgreich: 87 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
@@ -1436,9 +1436,9 @@
       "competition": "C-Junioren Kreisliga Prignitz/Ruppin, 9. Spieltag",
       "home": "SC Hertha Karstädt 1923",
       "away": "Berger SV",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 5,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "SC Hertha Karstädt 1923"
       ],
@@ -1474,9 +1474,9 @@
       "competition": "A-Junioren Brandenburgliga, 11. Spieltag",
       "home": "SpG Wittstock/Meyenburg",
       "away": "SV Falkensee-Finkenkrug",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 3,
+      "status": "finished",
       "tracked_clubs": [
         "Meyenburger SV Wacker 1922",
         "FK Hansa Wittstock 1919"

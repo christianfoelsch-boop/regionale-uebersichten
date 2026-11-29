@@ -1,10 +1,8 @@
 {
-  "updated": "2026-11-29T03:01:15+00:00",
+  "updated": "2026-11-29T14:10:41+00:00",
   "region": "Wittenberge / Perleberg / Pritzwalk",
   "status": "Live-Abgleich: 3 Treffer",
   "errors": [
-    "kaufda-wittenberge: HTTPError: HTTP Error 503: Service Unavailable",
-    "kaufda-perleberg: HTTPError: HTTP Error 503: Service Unavailable",
     "netto-wittenberge: HTTPError: HTTP Error 403: Forbidden",
     "netto-perleberg: HTTPError: HTTP Error 403: Forbidden",
     "netto-pritzwalk: HTTPError: HTTP Error 403: Forbidden"
