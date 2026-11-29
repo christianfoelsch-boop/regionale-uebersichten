@@ -1,8 +1,10 @@
 {
-  "updated": "2026-11-28T22:07:15+00:00",
+  "updated": "2026-11-29T03:01:15+00:00",
   "region": "Wittenberge / Perleberg / Pritzwalk",
   "status": "Live-Abgleich: 3 Treffer",
   "errors": [
+    "kaufda-wittenberge: HTTPError: HTTP Error 503: Service Unavailable",
+    "kaufda-perleberg: HTTPError: HTTP Error 503: Service Unavailable",
     "netto-wittenberge: HTTPError: HTTP Error 403: Forbidden",
     "netto-perleberg: HTTPError: HTTP Error 403: Forbidden",
     "netto-pritzwalk: HTTPError: HTTP Error 403: Forbidden"
@@ -25,20 +27,6 @@
     {
       "retailer": "Netto Marken-Discount",
       "product": "Krombacher Pils / alkoholfrei",
-      "pack": "20 × 0.5 l",
-      "price": 6.99,
-      "liter_price": 1.58,
-      "start": "2026-11-15",
-      "end": "2026-11-21",
-      "scope": "Kontrollquelle; Filialgültigkeit regional prüfen",
-      "source": "Marktguru",
-      "source_url": "https://www.marktguru.de/b/krombacher",
-      "note": "Automatisch aus der Angebotsseite gelesen.",
-      "place": "Perleberg"
-    },
-    {
-      "retailer": "Netto Marken-Discount",
-      "product": "Krombacher Pils / alkoholfrei",
       "pack": "20 × 0,5 l",
       "price": 10.99,
       "liter_price": null,
@@ -53,39 +41,11 @@
     {
       "retailer": "Netto Marken-Discount",
       "product": "Krombacher Pils / alkoholfrei",
-      "pack": "20 × 0.5 l",
-      "price": 6.99,
-      "liter_price": 1.58,
-      "start": "2026-11-15",
-      "end": "2026-11-21",
-      "scope": "Kontrollquelle; Filialgültigkeit regional prüfen",
-      "source": "Marktguru",
-      "source_url": "https://www.marktguru.de/b/krombacher",
-      "note": "Automatisch aus der Angebotsseite gelesen.",
-      "place": "Pritzwalk"
-    },
-    {
-      "retailer": "Netto Marken-Discount",
-      "product": "Krombacher Pils / alkoholfrei",
       "pack": "20 × 0,5 l",
       "price": 10.99,
       "liter_price": null,
       "start": "2026-10-25",
       "end": "2026-10-31",
-      "scope": "Kontrollquelle; Filialgültigkeit regional prüfen",
-      "source": "Marktguru",
-      "source_url": "https://www.marktguru.de/b/krombacher",
-      "note": "Automatisch aus der Angebotsseite gelesen.",
-      "place": "Wittenberge"
-    },
-    {
-      "retailer": "Netto Marken-Discount",
-      "product": "Krombacher Pils / alkoholfrei",
-      "pack": "20 × 0.5 l",
-      "price": 6.99,
-      "liter_price": 1.58,
-      "start": "2026-11-15",
-      "end": "2026-11-21",
       "scope": "Kontrollquelle; Filialgültigkeit regional prüfen",
       "source": "Marktguru",
       "source_url": "https://www.marktguru.de/b/krombacher",
