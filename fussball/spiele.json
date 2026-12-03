@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T07:56:15+00:00",
-  "status": "Live-Abgleich erfolgreich: 73 Spiele neu gelesen",
+  "updated": "2026-12-03T12:32:44+00:00",
+  "status": "Live-Abgleich erfolgreich: 72 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
   "errors": [],
@@ -1375,6 +1375,25 @@
     },
     {
       "date": "2026-12-05",
+      "time": "10:30",
+      "competition": "B-Junioren Landesklasse Nord Brandenburg, 11. Spieltag",
+      "home": "Werderaner FC Viktoria 1920",
+      "away": "SSV Einheit Perleberg",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SSV Einheit Perleberg"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/werderaner-fc-viktoria-1920-u17-1-ssv-einheit-perleberg-u17-1-261205",
+      "tracked_places": [
+        "Perleberg"
+      ]
+    },
+    {
+      "date": "2026-12-05",
       "time": "11:00",
       "competition": "C-Junioren Kreisliga Prignitz/Ruppin, 1. Spieltag",
       "home": "SC Hertha Karstädt 1923",
@@ -1390,25 +1409,6 @@
       "source_url": "https://www.fupa.net/match/sc-hertha-karstaedt-1923-u15-1-sv-rot-weiss-kyritz-u15-1-261205",
       "tracked_places": [
         "Umgebung"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "11:00",
-      "competition": "B-Junioren Landesklasse Nord Brandenburg, 11. Spieltag",
-      "home": "Werderaner FC Viktoria 1920",
-      "away": "SSV Einheit Perleberg",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
-      "tracked_clubs": [
-        "SSV Einheit Perleberg"
-      ],
-      "scope": "kern",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/werderaner-fc-viktoria-1920-u17-1-ssv-einheit-perleberg-u17-1-261205",
-      "tracked_places": [
-        "Perleberg"
       ]
     },
     {
@@ -1453,25 +1453,6 @@
       "date": "2026-12-05",
       "time": "13:00",
       "competition": "Landesklasse West Brandenburg, 14. Spieltag",
-      "home": "FC Borussia Brandenburg",
-      "away": "FSV Veritas Wittenberge/Breese",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
-      "tracked_clubs": [
-        "FSV Veritas Wittenberge/Breese"
-      ],
-      "scope": "kern",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/fc-borussia-brandenburg-m1-fsv-veritas-wittenbergebreese-m1-261205",
-      "tracked_places": [
-        "Wittenberge"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "13:00",
-      "competition": "Landesklasse West Brandenburg, 14. Spieltag",
       "home": "Pritzwalker FHV 03",
       "away": "SV Babelsberg 03 II",
       "home_score": null,
@@ -1504,6 +1485,25 @@
       "source_url": "https://www.fupa.net/match/ssv-einheit-perleberg-m1-tsv-chemie-premnitz-m1-261205",
       "tracked_places": [
         "Perleberg"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "13:30",
+      "competition": "Landesklasse West Brandenburg, 14. Spieltag",
+      "home": "FC Borussia Brandenburg",
+      "away": "FSV Veritas Wittenberge/Breese",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fc-borussia-brandenburg-m1-fsv-veritas-wittenbergebreese-m1-261205",
+      "tracked_places": [
+        "Wittenberge"
       ]
     },
     {
