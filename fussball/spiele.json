@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:16:36+00:00",
+  "updated": "2026-12-05T22:16:22+00:00",
   "status": "Live-Abgleich erfolgreich: 68 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
@@ -1474,9 +1474,9 @@
       "competition": "Landesklasse West Brandenburg, 14. Spieltag",
       "home": "FC Borussia Brandenburg",
       "away": "FSV Veritas Wittenberge/Breese",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -1493,9 +1493,9 @@
       "competition": "Frauen Landesklasse West Brandenburg, 10. Spieltag",
       "home": "SG RSV Eintr. / FC Hertha 03",
       "away": "SpG Veritas/Prignitz",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 7,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
