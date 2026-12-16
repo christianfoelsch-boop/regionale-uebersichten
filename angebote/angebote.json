@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T07:36:30+00:00",
+  "updated": "2026-12-16T04:44:12+00:00",
   "region": "Wittenberge / Perleberg / Pritzwalk",
-  "status": "Live-Abgleich: 6 Treffer",
+  "status": "Live-Abgleich: 3 Treffer",
   "errors": [
     "netto-wittenberge: HTTPError: HTTP Error 403: Forbidden",
     "netto-perleberg: HTTPError: HTTP Error 403: Forbidden",
