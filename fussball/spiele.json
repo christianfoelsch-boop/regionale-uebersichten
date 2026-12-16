@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T04:44:23+00:00",
-  "status": "Live-Abgleich erfolgreich: 26 Spiele neu gelesen",
+  "updated": "2026-12-16T15:56:04+00:00",
+  "status": "Live-Abgleich erfolgreich: 28 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
   "errors": [],
@@ -751,6 +751,44 @@
       "source_url": "https://www.fupa.net/match/sv-babelsberg-03-w2-fsv-veritas-wittenbergebreese-w1-261212",
       "tracked_places": [
         "Wittenberge"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "14:00",
+      "competition": "Testspiele",
+      "home": "FSV Veritas Wittenberge/Breese II",
+      "away": "FSV Havelberg",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-m2-fsv-havelberg-m1-261217",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "time": "19:00",
+      "competition": "Testspiele",
+      "home": "SG 03 Ludwigslust/Grabow",
+      "away": "SSV Einheit Perleberg",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SSV Einheit Perleberg"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sg-03-ludwigslustgrabow-m1-ssv-einheit-perleberg-m1-270119",
+      "tracked_places": [
+        "Perleberg"
       ]
     }
   ]
