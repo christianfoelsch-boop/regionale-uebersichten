@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T12:14:23+00:00",
-  "status": "Live-Abgleich erfolgreich: 14 Spiele neu gelesen",
+  "updated": "2026-12-23T20:38:14+00:00",
+  "status": "Live-Abgleich erfolgreich: 20 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
   "errors": [],
@@ -309,6 +309,120 @@
       "scope": "kern",
       "source": "FuPa",
       "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-m2-fsv-havelberg-m1-261217",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "competition": "Budenzauber des Post SV Stendal, Gruppe A",
+      "home": "FSV Saxonia Tangermünde II",
+      "away": "FSV Veritas Wittenberge/Breese II",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fsv-saxonia-tangermuende-m2-fsv-veritas-wittenbergebreese-m2-261227",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:42",
+      "competition": "Budenzauber des Post SV Stendal, Gruppe A",
+      "home": "Möringer SV",
+      "away": "FSV Veritas Wittenberge/Breese II",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/moeringer-sv-m1-fsv-veritas-wittenbergebreese-m2-261227",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "20:06",
+      "competition": "Budenzauber des Post SV Stendal, Gruppe A",
+      "home": "FSV Veritas Wittenberge/Breese II",
+      "away": "Post SV Stendal",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-m2-post-sv-stendal-m1-261227",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "14:42",
+      "competition": "Hallenturnier von Eintracht Walsleben, Gruppe B - Frauen",
+      "home": "SV Eintracht Walsleben",
+      "away": "SpG Veritas/Prignitz",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sv-eintracht-walsleben-w1-fsv-veritas-wittenbergebreese-w1-270103",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:38",
+      "competition": "Hallenturnier von Eintracht Walsleben, Gruppe B - Frauen",
+      "home": "SpG Veritas/Prignitz",
+      "away": "SV Rochau",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-w1-sv-rochau-1497280-270103",
+      "tracked_places": [
+        "Wittenberge"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:34",
+      "competition": "Hallenturnier von Eintracht Walsleben, Gruppe B - Frauen",
+      "home": "SpG Veritas/Prignitz",
+      "away": "SV Eintracht Walsleben II",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "FSV Veritas Wittenberge/Breese"
+      ],
+      "scope": "kern",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-w1-sv-eintracht-walsleben-ii-1497281-270103",
       "tracked_places": [
         "Wittenberge"
       ]
