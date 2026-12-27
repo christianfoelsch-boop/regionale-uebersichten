@@ -1,9 +1,11 @@
 {
-  "updated": "2026-12-27T11:44:49+00:00",
-  "status": "Live-Abgleich erfolgreich: 19 Spiele neu gelesen",
+  "updated": "2026-12-27T19:41:21+00:00",
+  "status": "Live-Abgleich erfolgreich: 23 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
-  "errors": [],
+  "errors": [
+    "Match https://www.fupa.net/match/sv-blumenthal-grabow-w1-fc-deetz-w1-270103_2: ValueError: Datum nicht ermittelbar"
+  ],
   "games": [
     {
       "date": "2026-12-06",
@@ -167,9 +169,9 @@
       "competition": "Budenzauber des Post SV Stendal, Gruppe A",
       "home": "FSV Saxonia Tangermünde II",
       "away": "FSV Veritas Wittenberge/Breese II",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -186,9 +188,9 @@
       "competition": "Budenzauber des Post SV Stendal, Gruppe A",
       "home": "Möringer SV",
       "away": "FSV Veritas Wittenberge/Breese II",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 4,
+      "away_score": 0,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -205,9 +207,9 @@
       "competition": "Budenzauber des Post SV Stendal, Gruppe A",
       "home": "FSV Veritas Wittenberge/Breese II",
       "away": "Post SV Stendal",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -353,6 +355,25 @@
     },
     {
       "date": "2027-01-03",
+      "time": "16:13",
+      "competition": "Meyer-Wassertechnik-Cup TSV Wustrau Frauen, Gruppe ALL",
+      "home": "SV Blumenthal-Grabow",
+      "away": "FC Deetz",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SV Blumenthal-Grabow"
+      ],
+      "scope": "umfeld",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sv-blumenthal-grabow-w1-fc-deetz-w1-270103",
+      "tracked_places": [
+        "Umgebung"
+      ]
+    },
+    {
+      "date": "2027-01-03",
       "time": "16:34",
       "competition": "Hallenturnier von Eintracht Walsleben, Gruppe B - Frauen",
       "home": "SpG Veritas/Prignitz",
@@ -368,6 +389,63 @@
       "source_url": "https://www.fupa.net/match/fsv-veritas-wittenbergebreese-w1-sv-eintracht-walsleben-ii-1497281-270103",
       "tracked_places": [
         "Wittenberge"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:39",
+      "competition": "Meyer-Wassertechnik-Cup TSV Wustrau Frauen, Gruppe ALL",
+      "home": "SV Blumenthal-Grabow",
+      "away": "TSV Wustrau",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SV Blumenthal-Grabow"
+      ],
+      "scope": "umfeld",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sv-blumenthal-grabow-w1-tsv-wustrau-w1-270103",
+      "tracked_places": [
+        "Umgebung"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:31",
+      "competition": "Meyer-Wassertechnik-Cup TSV Wustrau Frauen, Gruppe ALL",
+      "home": "SG Blau-Weiß Leegebruch 1948",
+      "away": "SV Blumenthal-Grabow",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SV Blumenthal-Grabow"
+      ],
+      "scope": "umfeld",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sg-blau-weiss-leegebruch-1948-w1-sv-blumenthal-grabow-w1-270103",
+      "tracked_places": [
+        "Umgebung"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "19:02",
+      "competition": "Meyer-Wassertechnik-Cup TSV Wustrau Frauen, Gruppe ALL",
+      "home": "SV Union Neuruppin 1990",
+      "away": "SV Blumenthal-Grabow",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SV Blumenthal-Grabow"
+      ],
+      "scope": "umfeld",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sv-union-neuruppin-1990-w1-sv-blumenthal-grabow-w1-270103",
+      "tracked_places": [
+        "Umgebung"
       ]
     },
     {
