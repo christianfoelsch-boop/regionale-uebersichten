@@ -1,110 +1,12 @@
 {
-  "updated": "2026-12-27T19:41:21+00:00",
-  "status": "Live-Abgleich erfolgreich: 23 Spiele neu gelesen",
+  "updated": "2026-12-28T02:06:21+00:00",
+  "status": "Live-Abgleich erfolgreich: 19 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
   "errors": [
     "Match https://www.fupa.net/match/sv-blumenthal-grabow-w1-fc-deetz-w1-270103_2: ValueError: Datum nicht ermittelbar"
   ],
   "games": [
-    {
-      "date": "2026-12-06",
-      "time": "11:00",
-      "competition": "A-Junioren Brandenburgliga, 12. Spieltag",
-      "home": "BSC Preußen 07 Blankenfelde-Mahlow",
-      "away": "SpG Wittstock/Meyenburg",
-      "home_score": 1,
-      "away_score": 3,
-      "status": "finished",
-      "tracked_clubs": [
-        "Meyenburger SV Wacker 1922",
-        "FK Hansa Wittstock 1919"
-      ],
-      "scope": "umfeld",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/bsc-preussen-07-blankenfelde-mahlow-u19-1-fk-hansa-wittstock-1919-u19-1-261206",
-      "tracked_places": [
-        "Umgebung"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "13:00",
-      "competition": "Kreisoberliga Prignitz/Ruppin, 13. Spieltag",
-      "home": "FK Hansa Wittstock 1919",
-      "away": "MSV 1919 Neuruppin II",
-      "home_score": 4,
-      "away_score": 1,
-      "status": "finished",
-      "tracked_clubs": [
-        "FK Hansa Wittstock 1919"
-      ],
-      "scope": "umfeld",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/fk-hansa-wittstock-1919-m1-msv-1919-neuruppin-m2-261206",
-      "tracked_places": [
-        "Umgebung"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "13:00",
-      "competition": "Kreisoberliga Prignitz/Ruppin, 13. Spieltag",
-      "home": "Meyenburger SV Wacker 1922",
-      "away": "FSV Veritas Wittenberge/Breese II",
-      "home_score": 2,
-      "away_score": 2,
-      "status": "finished",
-      "tracked_clubs": [
-        "FSV Veritas Wittenberge/Breese",
-        "Meyenburger SV Wacker 1922"
-      ],
-      "scope": "kern",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/meyenburger-sv-wacker-1922-m1-fsv-veritas-wittenbergebreese-m2-261206",
-      "tracked_places": [
-        "Wittenberge",
-        "Umgebung"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "13:00",
-      "competition": "Kreisoberliga Prignitz/Ruppin, 13. Spieltag",
-      "home": "SV Schwarz-Rot Neustadt/Dosse II",
-      "away": "Putlitzer SV 1921",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
-      "tracked_clubs": [
-        "Putlitzer SV 1921"
-      ],
-      "scope": "umfeld",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/sv-schwarz-rot-neustadtdosse-m2-putlitzer-sv-1921-m1-261206",
-      "tracked_places": [
-        "Umgebung"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "13:00",
-      "competition": "Kreisoberliga Prignitz/Ruppin, 13. Spieltag",
-      "home": "Zernitzer SV 1951",
-      "away": "SV Blumenthal-Grabow",
-      "home_score": 5,
-      "away_score": 0,
-      "status": "finished",
-      "tracked_clubs": [
-        "SV Blumenthal-Grabow"
-      ],
-      "scope": "umfeld",
-      "source": "FuPa",
-      "source_url": "https://www.fupa.net/match/zernitzer-sv-1951-m1-sv-blumenthal-grabow-m1-261206",
-      "tracked_places": [
-        "Umgebung"
-      ]
-    },
     {
       "date": "2026-12-12",
       "time": "11:00",
@@ -207,9 +109,9 @@
       "competition": "Budenzauber des Post SV Stendal, Gruppe A",
       "home": "FSV Veritas Wittenberge/Breese II",
       "away": "Post SV Stendal",
-      "home_score": 0,
-      "away_score": 1,
-      "status": "finished",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
       "tracked_clubs": [
         "FSV Veritas Wittenberge/Breese"
       ],
@@ -368,6 +270,25 @@
       "scope": "umfeld",
       "source": "FuPa",
       "source_url": "https://www.fupa.net/match/sv-blumenthal-grabow-w1-fc-deetz-w1-270103",
+      "tracked_places": [
+        "Umgebung"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:13",
+      "competition": "Meyer-Wassertechnik-Cup TSV Wustrau Frauen, Gruppe ALL",
+      "home": "SV Blumenthal-Grabow",
+      "away": "SV Glienicke-Nordbahn",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "tracked_clubs": [
+        "SV Blumenthal-Grabow"
+      ],
+      "scope": "umfeld",
+      "source": "FuPa",
+      "source_url": "https://www.fupa.net/match/sv-blumenthal-grabow-w1-sv-glienicke-nordbahn-1497706-270103",
       "tracked_places": [
         "Umgebung"
       ]
