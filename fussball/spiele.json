@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:17:21+00:00",
+  "updated": "2026-12-31T02:35:42+00:00",
   "status": "Live-Abgleich erfolgreich: 19 Spiele neu gelesen",
   "region": "Pritzwalk / Wittenberge / Perleberg",
   "season": "2026/2027",
@@ -204,9 +204,9 @@
       "competition": "Meyer-Wassertechnik-Cup TSV Wustrau 1. Männer, Gruppe A",
       "home": "Post SV 1921 Zehlendorf",
       "away": "Pritzwalker FHV 03",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "finished",
       "tracked_clubs": [
         "Pritzwalker FHV 03"
       ],
